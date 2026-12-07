@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" fill="none">
+  <defs>
+    <linearGradient id="vaaMasterGold" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#8C631E" />
+      <stop offset="30%" stop-color="#D7B257" />
+      <stop offset="50%" stop-color="#F5E19E" />
+      <stop offset="72%" stop-color="#C4973D" />
+      <stop offset="100%" stop-color="#855C18" />
+    </linearGradient>
+    <linearGradient id="vaaRuleFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4973D" stop-opacity="0" />
+      <stop offset="25%" stop-color="#D7B257" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#D7B257" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#C4973D" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Centered Crest Emblem -->
+  <g transform="translate(120, 4)">
+    <path d="M120 5 L122.4 13.6 L131 16 L122.4 18.4 L120 27 L117.6 18.4 L109 16 L117.6 13.6 Z" fill="url(#vaaMasterGold)" />
+    <path d="M97 19 L98.3 23.7 L103 25 L98.3 26.3 L97 31 L95.7 26.3 L91 25 L95.7 23.7 Z" fill="url(#vaaMasterGold)" />
+    <path d="M143 19 L144.3 23.7 L149 25 L144.3 26.3 L143 31 L141.7 26.3 L137 25 L141.7 23.7 Z" fill="url(#vaaMasterGold)" />
+
+    <path
+      d="M44 65 C30 65, 29 53, 41 53 C57 53, 74 34, 120 34 C166 34, 183 53, 199 53 C211 53, 210 65, 196 65 C186 65, 180 58, 179 56"
+      stroke="url(#vaaMasterGold)"
+      stroke-width="2.1"
+      stroke-linecap="round"
+    />
+    <path
+      d="M44 65 C54 65, 60 58, 61 56"
+      stroke="url(#vaaMasterGold)"
+      stroke-width="2.1"
+      stroke-linecap="round"
+    />
+
+    <path d="M54 78 Q68 69 75 59" stroke="url(#vaaMasterGold)" stroke-width="1.4" stroke-linecap="round" />
+    <path d="M62 82 Q73 75 79 68" stroke="url(#vaaMasterGold)" stroke-width="1.1" stroke-linecap="round" opacity="0.85" />
+    <path d="M186 78 Q172 69 165 59" stroke="url(#vaaMasterGold)" stroke-width="1.4" stroke-linecap="round" />
+    <path d="M178 82 Q167 75 161 68" stroke="url(#vaaMasterGold)" stroke-width="1.1" stroke-linecap="round" opacity="0.85" />
+
+    <g stroke="url(#vaaMasterGold)" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+      <polygon points="94,48 146,48 164,65 120,111 76,65" />
+      <line x1="76" y1="65" x2="164" y2="65" />
+      <polyline points="94,48 103,65 120,48 137,65 146,48" stroke-width="1.9" />
+      <line x1="87" y1="65" x2="106" y2="48" stroke-width="1.6" />
+      <line x1="153" y1="65" x2="134" y2="48" stroke-width="1.6" />
+      <line x1="103" y1="65" x2="120" y2="111" stroke-width="1.9" />
+      <line x1="137" y1="65" x2="120" y2="111" stroke-width="1.9" />
+      <line x1="120" y1="48" x2="120" y2="111" stroke-width="1.5" opacity="0.8" />
+    </g>
+  </g>
+
+  <!-- Primary Serif Wordmark -->
+  <text
+    x="240"
+    y="156"
+    text-anchor="middle"
+    fill="url(#vaaMasterGold)"
+    font-family="'Cinzel', 'Cormorant Garamond', Georgia, serif"
+    font-size="40"
+    font-weight="600"
+    letter-spacing="4"
+  >
+    VAA DIAMONDS
+  </text>
+
+  <!-- Flanking Hairline Rules -->
+  <rect x="34" y="168" width="412" height="1.2" fill="url(#vaaRuleFade)" />
+
+  <!-- Calligraphic Subtitle -->
+  <text
+    x="240"
+    y="198"
+    text-anchor="middle"
+    fill="#1E1915"
+    font-family="'Great Vibes', 'Brush Script MT', 'Segoe Script', cursive"
+    font-size="30"
+    font-weight="400"
+  >
+    Impression of Beauty
+  </text>
+</svg>

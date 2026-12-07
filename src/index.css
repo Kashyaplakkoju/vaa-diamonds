@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    --target-size: 24px;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.light {
+    color-scheme: light;
+  }
+
+  @media (pointer: coarse) {
+    :root {
+      --target-size: 44px;
+    }
+  }
+
+  :where(button, select, textarea, input:not([type="checkbox"], [type="radio"]), [role="button"], nav a) {
+    min-block-size: var(--target-size);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FAF7F2;
+    color: #181512;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark body {
+    background-color: #090807;
+    color: #F4EFE6;
+  }
+
+  nav, nav a, nav button, nav span {
+    white-space: nowrap;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p, li {
+    text-wrap: pretty;
+  }
+
+  img, video {
+    max-inline-size: 100%;
+  }
+
+  header {
+    padding-top: max(1rem, env(safe-area-inset-top, 0px));
+    padding-left: max(1rem, env(safe-area-inset-left, 0px));
+    padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Brushed Sovereign Gold Typography */
+.text-gold-metallic {
+  background: linear-gradient(135deg, #7B5416 0%, #B88B35 45%, #8D641D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gold-metallic {
+  background: linear-gradient(135deg, #BFA054 0%, #F5E2A6 52%, #C4953C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Tactile Double-Bezel Atelier Surface */
+.bezel-outer {
+  background: rgba(166, 124, 46, 0.05);
+  border: 1px solid rgba(166, 124, 46, 0.16);
+  box-shadow: 0 20px 50px -20px rgba(24, 21, 18, 0.08);
+}
+
+.dark .bezel-outer {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.72);
+}
+
+.bezel-inner {
+  background: #FFFFFF;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 20px -6px rgba(24, 21, 18, 0.06);
+}
+
+.dark .bezel-inner {
+  background: #12100E;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 30px -8px rgba(0, 0, 0, 0.65);
+}
+
+/* Fixed pointer-events-none paper grain */
+.atelier-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0.024;
+  background-image: radial-gradient(#181512 0.6px, transparent 0.6px);
+  background-size: 14px 14px;
+}
+
+.dark .atelier-grain {
+  opacity: 0.03;
+  background-image: radial-gradient(#F5E2A6 0.55px, transparent 0.55px);
+}
+
+/* Smooth ease-out-cubic transitions */
+.ease-atelier {
+  transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4EFE6;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #090807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7B28A;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #3B3224;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B88B35;
+}
